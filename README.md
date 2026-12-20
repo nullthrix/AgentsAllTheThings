@@ -1,4 +1,6 @@
 # AgentsAllTheThings
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/6f72d1e3-abd1-47f3-9980-fc6e0d7746cf" />
+
 
 A self-contained bug-bounty agent bootstrap kit for OpenCode V2. It ships
 the prompts, reference files, MCP configuration template, persistent-browser
